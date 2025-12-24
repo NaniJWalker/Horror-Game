@@ -1,2 +1,2 @@
-# Horror-Game
-Create my own mini-horror game which involves an object chasing the player around a house.
+# p5.play-boilerplate
+Boiler plate for p5.play
